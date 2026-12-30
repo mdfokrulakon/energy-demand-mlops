@@ -16,7 +16,7 @@ def make_features(series: pd.Series) -> pd.DataFrame:
     idx = series.index
     return pd.DataFrame({
         "hour": idx.hour,
-        "dayofweek": idx.dayofweek,
+        "dayofweek": idx.day_of_week,
         "month": idx.month,
         "lag_24": series.shift(24),
         "lag_48": series.shift(48),
