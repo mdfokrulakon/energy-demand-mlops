@@ -1,0 +1,7 @@
+data/*
+!data/.gitkeep
+models/*.joblib
+.venv/
+__pycache__/
+.pytest_cache/
+kaggle.json
