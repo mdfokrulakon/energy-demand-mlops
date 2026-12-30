@@ -59,3 +59,6 @@ See `reports/metrics.json` after training.
 
 ## Limitations
 No weather or holiday features; the dataset is historical, so monitoring is simulated.
+
+## License
+[MIT](LICENSE)
